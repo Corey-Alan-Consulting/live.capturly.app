@@ -5,7 +5,7 @@ peer-to-peer live audio/video for remote guests), served as a static site from
 `Dockerfile` + `nginx.conf` at https://live.capturly.app. A fork under AGPL-3.0;
 the complete corresponding source of the deployed instance is this repository.
 
-<!-- SYNCED FROM framework/agents/base.md @ 656c115 — do not edit here; fix in framework and re-sync. -->
+<!-- SYNCED FROM framework/agents/base.md @ 53eb5b9 — do not edit here; fix in framework and re-sync. -->
 
 # Corey Alan Consulting — org rules
 
@@ -27,7 +27,7 @@ TypeScript (strict) · Next.js App Router · pnpm 10 + Turborepo · Prisma + Pos
 
 ## When unsure
 
-Consult framework first: `standards/` for requirements, `platform/` for infra contracts, `guides/` for procedures, `decisions/` for why. If framework lacks the answer, say so rather than inventing a convention, and flag it for `framework/meta/BACKLOG.md`.
+Consult framework first: `standards/` for requirements, `platform/` for infra contracts, `guides/` for procedures, `decisions/` for why. If framework lacks the answer, say so rather than inventing a convention, and open a framework issue for it (`framework/meta/issues.md`).
 
 <!-- END SYNC: framework/agents/base.md -->
 
